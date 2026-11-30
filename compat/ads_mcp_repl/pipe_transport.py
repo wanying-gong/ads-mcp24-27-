@@ -23,8 +23,15 @@ def pipe_name(key: Path) -> str:
     return r'\\.\pipe\adsmcp-' + identity
 
 
+def _poll(channel, timeout):
+    try:
+        return channel.poll(timeout)
+    except BrokenPipeError as error:
+        raise EOFError('Named pipe peer disconnected') from error
+
+
 def _receive(channel, count=32):
-    if not channel.poll(30):
+    if not _poll(channel, 30):
         raise TimeoutError('Named pipe authentication timed out')
     data = channel.recv_bytes(count)
     if len(data) != count:
@@ -76,13 +83,15 @@ class ConnectionStream:
     def __init__(self, channel):
         self.channel = channel
         self.buffer = bytearray()
+        self.close_lock = threading.Lock()
 
     @property
     def closed(self):
         return self.channel.closed
 
     def close(self):
-        self.channel.close()
+        with self.close_lock:
+            self.channel.close()
 
     def fileno(self):
         return self.channel.fileno()
@@ -90,7 +99,7 @@ class ConnectionStream:
     def poll(self, timeout):
         # RPyC passes its Timeout helper as well as numeric timeouts.
         seconds = timeout.timeleft() if hasattr(timeout, 'timeleft') else timeout
-        return bool(self.buffer) or self.channel.poll(seconds)
+        return bool(self.buffer) or _poll(self.channel, seconds)
 
     def read(self, count):
         while len(self.buffer) < count:
@@ -120,46 +129,84 @@ def connect(key: Path, secret: bytes):
 class PipeServer:
     """Own a listener and authenticated connections without changing ADS threads."""
     def __init__(self, key: Path, secret: bytes, service):
-        self.listener = Listener(pipe_name(key), family='AF_PIPE', authkey=None)
+        self.address = pipe_name(key)
+        self.listener = Listener(self.address, family='AF_PIPE', authkey=None)
+        self.started = False
         self.secret, self.service = secret, service
         self.stopped = threading.Event()
         self.clients = set()
         self.lock = threading.Lock()
 
     def start(self):
-        while not self.stopped.is_set():
-            try:
-                channel = self.listener.accept()
-            except (OSError, EOFError):
-                break
-            with self.lock:
-                if self.stopped.is_set():
-                    channel.close()
+        with self.lock:
+            if self.stopped.is_set():
+                return
+            self.started = True
+        try:
+            while not self.stopped.is_set():
+                try:
+                    channel = self.listener.accept()
+                except (OSError, EOFError):
                     break
-                self.clients.add(channel)
-            threading.Thread(target=self._serve, args=(channel,), daemon=True).start()
+                with self.lock:
+                    if self.stopped.is_set():
+                        channel.close()
+                        break
+                    stream = ConnectionStream(channel)
+                    self.clients.add(stream)
+                threading.Thread(target=self._serve, args=(stream,), daemon=True).start()
+        finally:
+            self.listener.close()
 
-    def _serve(self, channel):
+    def _serve(self, stream):
+        channel = stream.channel
         connection = None
         try:
             require_local_client(channel)
             authenticate(channel, self.secret, server=True)
             from rpyc.utils.factory import connect_stream
-            connection = connect_stream(ConnectionStream(channel), service=self.service,
+            connection = connect_stream(stream, service=self.service,
                                         config={'allow_all_attrs': True})
             connection.serve_all()
         except (AuthenticationError, OSError, EOFError, TimeoutError):
             pass
         finally:
-            if connection is not None:
-                connection.close()
-            channel.close()
-            with self.lock:
-                self.clients.discard(channel)
+            try:
+                if connection is not None:
+                    connection.close()
+            finally:
+                stream.close()
+                with self.lock:
+                    self.clients.discard(stream)
 
     def close(self):
-        self.stopped.set()
-        self.listener.close()
         with self.lock:
-            for channel in self.clients:
-                channel.close()
+            if self.stopped.is_set():
+                return
+            self.stopped.set()
+            for stream in self.clients:
+                stream.close()
+            if self.started:
+                self._wake_listener()
+            else:
+                self.listener.close()
+
+    def _wake_listener(self):
+        import _winapi
+
+        # Listener.close() cannot cancel the pipe instance already in accept().
+        # A one-shot local client wakes it without the retry delay in Client().
+        try:
+            handle = _winapi.CreateFile(
+                self.address, _winapi.GENERIC_READ | _winapi.GENERIC_WRITE,
+                0, _winapi.NULL, _winapi.OPEN_EXISTING,
+                _winapi.FILE_FLAG_OVERLAPPED, _winapi.NULL,
+            )
+        except FileNotFoundError:
+            return  # The listener has already closed.
+        except OSError as error:
+            if error.winerror != _winapi.ERROR_PIPE_BUSY:
+                raise
+            # Another client has already connected and will wake accept().
+        else:
+            _winapi.CloseHandle(handle)

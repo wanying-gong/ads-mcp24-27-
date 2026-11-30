@@ -10,12 +10,22 @@ from ctypes import wintypes as W
 from pathlib import Path
 
 
+class _SecurityAttributes(C.Structure):
+    _fields_ = [
+        ('length', W.DWORD),
+        ('descriptor', C.c_void_p),
+        ('inherit_handle', W.BOOL),
+    ]
+
+
 def _apis():
     kernel = C.WinDLL('kernel32', use_last_error=True)
     advapi = C.WinDLL('advapi32', use_last_error=True)
     kernel.GetCurrentProcess.restype = W.HANDLE
     kernel.CloseHandle.argtypes = [W.HANDLE]
     kernel.LocalFree.argtypes = [W.HLOCAL]
+    kernel.CreateDirectoryW.argtypes = [W.LPCWSTR, C.POINTER(_SecurityAttributes)]
+    kernel.CreateDirectoryW.restype = W.BOOL
     advapi.OpenProcessToken.argtypes = [W.HANDLE, W.DWORD, C.POINTER(W.HANDLE)]
     advapi.GetTokenInformation.argtypes = [W.HANDLE, C.c_int, C.c_void_p, W.DWORD, C.POINTER(W.DWORD)]
     advapi.ConvertSidToStringSidW.argtypes = [C.c_void_p, C.POINTER(W.LPWSTR)]
@@ -24,6 +34,7 @@ def _apis():
                                           C.POINTER(C.c_void_p), C.c_void_p, C.POINTER(C.c_void_p)]
     advapi.SetNamedSecurityInfoW.argtypes = [W.LPWSTR, C.c_int, W.DWORD, C.c_void_p, C.c_void_p, C.c_void_p, C.c_void_p]
     advapi.GetSecurityDescriptorDacl.argtypes = [C.c_void_p, C.POINTER(W.BOOL), C.POINTER(C.c_void_p), C.POINTER(W.BOOL)]
+    advapi.GetSecurityDescriptorOwner.argtypes = [C.c_void_p, C.POINTER(C.c_void_p), C.POINTER(W.BOOL)]
     advapi.GetSecurityDescriptorControl.argtypes = [C.c_void_p, C.POINTER(W.WORD), C.POINTER(W.DWORD)]
     advapi.GetAce.argtypes = [C.c_void_p, W.DWORD, C.POINTER(C.c_void_p)]
     return kernel, advapi
@@ -73,25 +84,60 @@ def _security(path: Path):
     return kernel, advapi, owner, dacl, descriptor
 
 
-def restrict(path: Path, *, directory: bool) -> None:
+def _private_descriptor(advapi, sid: str, *, directory: bool):
+    descriptor = C.c_void_p()
+    flags = 'OICI' if directory else ''
+    sddl = f'O:{sid}D:P(A;{flags};FA;;;{sid})(A;{flags};FA;;;SY)'
+    if not advapi.ConvertStringSecurityDescriptorToSecurityDescriptorW(sddl, 1, C.byref(descriptor), None):
+        raise C.WinError(C.get_last_error())
+    return descriptor
+
+
+def private_directory(path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    check_path(path.parent)
+    kernel, advapi = _apis()
+    descriptor = _private_descriptor(advapi, current_sid(), directory=True)
+    attributes = _SecurityAttributes(C.sizeof(_SecurityAttributes), descriptor, False)
+    try:
+        # The token's default owner can be Administrators for elevated users.
+        created = kernel.CreateDirectoryW(str(path), C.byref(attributes))
+        error = C.get_last_error() if not created else 0
+    finally:
+        kernel.LocalFree(descriptor)
+    if created:
+        verify(path)
+    elif error == 183:  # ERROR_ALREADY_EXISTS
+        if not path.is_dir():
+            raise PermissionError(f'Not a real directory: {path}')
+        restrict(path, directory=True)
+    else:
+        raise C.WinError(error)
+
+
+def restrict(path: Path, *, directory: bool, new_file: bool = False) -> None:
     check_path(path)
     sid = current_sid()
     kernel, advapi, owner, _, previous = _security(path)
     try:
-        if _sid_text(advapi, kernel, owner) != sid:
+        set_owner = _sid_text(advapi, kernel, owner) != sid
+        if set_owner and not new_file:
             raise PermissionError(f'Private path belongs to another user: {path}')
     finally:
         kernel.LocalFree(previous)
-    descriptor = C.c_void_p()
-    flags = 'OICI' if directory else ''
-    sddl = f'D:P(A;{flags};FA;;;{sid})(A;{flags};FA;;;SY)'
-    if not advapi.ConvertStringSecurityDescriptorToSecurityDescriptorW(sddl, 1, C.byref(descriptor), None):
-        raise C.WinError(C.get_last_error())
+    descriptor = _private_descriptor(advapi, sid, directory=directory)
     try:
-        present, defaulted, dacl = W.BOOL(), W.BOOL(), C.c_void_p()
+        present, defaulted = W.BOOL(), W.BOOL()
+        dacl, owner = C.c_void_p(), C.c_void_p()
         if not advapi.GetSecurityDescriptorDacl(descriptor, C.byref(present), C.byref(dacl), C.byref(defaulted)):
             raise C.WinError(C.get_last_error())
-        status = advapi.SetNamedSecurityInfoW(str(path), 1, 0x80000004, None, None, dacl, None)
+        security_info = 0x80000004  # PROTECTED_DACL_SECURITY_INFORMATION | DACL_SECURITY_INFORMATION
+        if set_owner:
+            # Only the exclusive temporary file inside our private directory may be claimed.
+            if not advapi.GetSecurityDescriptorOwner(descriptor, C.byref(owner), C.byref(defaulted)):
+                raise C.WinError(C.get_last_error())
+            security_info |= 1  # OWNER_SECURITY_INFORMATION
+        status = advapi.SetNamedSecurityInfoW(str(path), 1, security_info, owner, None, dacl, None)
         if status:
             raise C.WinError(status)
     finally:

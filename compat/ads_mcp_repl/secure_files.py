@@ -25,14 +25,14 @@ def unix_socket_path(key: Path) -> Path:
 
 def private_directory(path: Path) -> None:
     """Create an owner-only directory; refuse links and directories owned by others."""
+    if os.name == "nt":
+        import windows_security
+        windows_security.private_directory(path)
+        return
     path.mkdir(mode=0o700, parents=True, exist_ok=True)
     info = path.lstat()
     if not stat.S_ISDIR(info.st_mode):
         raise PermissionError(f"Not a real directory: {path}")
-    if os.name == "nt":
-        import windows_security
-        windows_security.restrict(path, directory=True)
-        return
     if info.st_uid != os.getuid():
         raise PermissionError(f"Registry directory belongs to another user: {path}")
     fd = os.open(path, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
@@ -60,7 +60,7 @@ def write_private(path: Path, data: bytes) -> None:
             os.fsync(stream.fileno())
         if os.name == "nt":
             import windows_security
-            windows_security.restrict(Path(temporary), directory=False)
+            windows_security.restrict(Path(temporary), directory=False, new_file=True)
         os.replace(temporary, path)
     finally:
         try:
