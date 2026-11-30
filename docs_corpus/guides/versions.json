@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "default_kernels": [
+    "641",
+    "650",
+    "651"
+  ],
+  "overrides": {
+    "getting-started/legacy-versions": [
+      "602",
+      "623"
+    ],
+    "getting-started/first-script": [
+      "602",
+      "623",
+      "641",
+      "650",
+      "651"
+    ],
+    "skills/simulate-and-plot": [
+      "602",
+      "623",
+      "641",
+      "650",
+      "651"
+    ]
+  },
+  "variants": {
+    "602": {
+      "getting-started/first-script": "variants/602/first-script.md",
+      "skills/simulate-and-plot": "variants/602/simulate-and-plot.md"
+    },
+    "623": {
+      "getting-started/first-script": "variants/623/first-script.md",
+      "skills/simulate-and-plot": "variants/623/simulate-and-plot.md"
+    }
+  },
+  "inventory_requires": {
+    "getting-started/execution-modes": {
+      "apis": [
+        "keysight.ads.de.is_pde_app",
+        "keysight.ads.de.db_uu",
+        "keysight.ads.de.app"
+      ],
+      "variants": [
+        {}
+      ]
+    },
+    "getting-started/environment": {
+      "apis": [
+        "keysight.ads.de.hpeesof_path",
+        "keysight.ads.de.version",
+        "keysight.ads.de.product_version"
+      ],
+      "variants": [
+        {}
+      ]
+    },
+    "getting-started/first-script": {
+      "apis": [
+        "keysight.ads.de.workspace_is_open",
+        "keysight.ads.de.create_workspace",
+        "keysight.ads.de.create_new_library",
+        "keysight.ads.de.close_workspace",
+        "keysight.ads.de.Workspace.open",
+        "keysight.ads.de.Workspace.add_library",
+        "keysight.ads.de.Workspace.open_library",
+        "keysight.ads.de.Library.setup_schematic_tech",
+        "{db}.create_schematic",
+        "{db}.Design.add_instance",
+        "{db}.Design.save_design",
+        "{db}.Instance.parameters",
+        "keysight.ads.de.open_workspace",
+        "keysight.ads.de.Workspace.design",
+        "{db}.Design.instances",
+        "keysight.ads.de.version"
+      ],
+      "variants": [
+        {
+          "years": [
+            2024
+          ],
+          "source": "variants/602/first-script.md",
+          "apis": [
+            "keysight.ads.de.LibraryMode.SHARED"
+          ],
+          "db": "keysight.ads.de.experimental_uu.db"
+        },
+        {
+          "years": [
+            2025
+          ],
+          "source": "variants/623/first-script.md",
+          "apis": [
+            "keysight.ads.de.LibraryMode.SHARED"
+          ],
+          "db": "keysight.ads.de.db_uu"
+        },
+        {
+          "years": [
+            2026,
+            2027
+          ],
+          "apis": [],
+          "db": "keysight.ads.de.db_uu"
+        }
+      ]
+    },
+    "skills/simulate-and-plot": {
+      "apis": [
+        "keysight.ads.de.workspace_is_open",
+        "keysight.ads.de.create_workspace",
+        "keysight.ads.de.create_new_library",
+        "keysight.ads.de.close_workspace",
+        "keysight.ads.de.Workspace.open",
+        "keysight.ads.de.Workspace.add_library",
+        "keysight.ads.de.Workspace.open_library",
+        "keysight.ads.de.Library.setup_schematic_tech",
+        "{db}.create_schematic",
+        "{db}.Design.add_instance",
+        "{db}.Design.save_design",
+        "{db}.Instance.parameters",
+        "keysight.ads.de.Workspace.path",
+        "{db}.Design.add_wire",
+        "{db}.Design.generate_netlist",
+        "keysight.edatoolbox.ads.CircuitSimulator.run_netlist",
+        "keysight.ads.dataset.open",
+        "keysight.ads.dataset.VariableBlock.to_dataframe"
+      ],
+      "variants": [
+        {
+          "years": [
+            2024
+          ],
+          "source": "variants/602/simulate-and-plot.md",
+          "apis": [
+            "keysight.ads.de.LibraryMode.SHARED"
+          ],
+          "db": "keysight.ads.de.experimental_uu.db"
+        },
+        {
+          "years": [
+            2025
+          ],
+          "source": "variants/623/simulate-and-plot.md",
+          "apis": [
+            "keysight.ads.de.LibraryMode.SHARED"
+          ],
+          "db": "keysight.ads.de.db_uu"
+        },
+        {
+          "years": [
+            2026,
+            2027
+          ],
+          "apis": [],
+          "db": "keysight.ads.de.db_uu"
+        }
+      ]
+    }
+  },
+  "verified_builds": [
+    "602.update2.2",
+    "623.update2.3",
+    "641.update2.1",
+    "650.shp",
+    "651.update0.1"
+  ]
+}

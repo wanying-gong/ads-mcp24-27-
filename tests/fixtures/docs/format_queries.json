@@ -1,0 +1,28 @@
+{
+  "queries": [
+    {
+      "query": "touchstone file",
+      "format": "touchstone"
+    },
+    {
+      "query": "读取Touchstone文件",
+      "format": "touchstone"
+    },
+    {
+      "query": "report results to csv",
+      "format": "csv"
+    },
+    {
+      "query": "导出CSV文件",
+      "format": "csv"
+    },
+    {
+      "query": "read HDF5 file",
+      "format": "hdf5"
+    },
+    {
+      "query": "导入MDF文件",
+      "format": "mdf"
+    }
+  ]
+}

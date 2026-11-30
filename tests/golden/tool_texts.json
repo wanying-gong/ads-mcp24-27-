@@ -1,0 +1,199 @@
+{
+  "_how_to_recapture": "Use the public protocol and feature-parity gates with the installed official binary and an isolated HOME. Supplemental local evidence supersedes historical flags.",
+  "cases": {
+    "list_sessions_idle": {
+      "tool": "list_sessions",
+      "pretty": true,
+      "is_error": false,
+      "our_is_error": false,
+      "compare": "superset",
+      "shape": {
+        "active": null,
+        "discovery_dir": "example",
+        "mode": "example",
+        "sessions": [
+          {
+            "exposed": false,
+            "host": "example",
+            "id": 1,
+            "pid": 1,
+            "rpyc_port": 1,
+            "schema_version": 1,
+            "version": "example",
+            "workspace_name": "example",
+            "workspace_path": "example"
+          }
+        ]
+      }
+    },
+    "connect_session_ok": {
+      "tool": "connect_session",
+      "pretty": true,
+      "is_error": false,
+      "our_is_error": false,
+      "compare": "exact",
+      "our_extra_keys": [],
+      "shape": {
+        "connected": true,
+        "mode": "example",
+        "note": "example",
+        "session": {
+          "exposed": false,
+          "host": "example",
+          "id": 1,
+          "pid": 1,
+          "rpyc_port": 1,
+          "schema_version": 1,
+          "version": "example",
+          "workspace_name": "example",
+          "workspace_path": "example"
+        }
+      }
+    },
+    "execute_python_ok": {
+      "tool": "execute_python",
+      "pretty": true,
+      "is_error": false,
+      "our_is_error": false,
+      "compare": "exact",
+      "_note": "the worker envelope, echoed with its internal request id and ok flag",
+      "shape": {
+        "id": 1,
+        "mode": "example",
+        "ok": true,
+        "stderr": "example",
+        "stdout": "example",
+        "success": true
+      }
+    },
+    "execute_python_user_error": {
+      "tool": "execute_python",
+      "pretty": true,
+      "is_error": false,
+      "our_is_error": false,
+      "compare": "exact",
+      "_note": "User errors preserve str(exc). Transport types travel in a separate internal field.",
+      "shape": {
+        "error": "example",
+        "id": 1,
+        "mode": "example",
+        "ok": true,
+        "stderr": "example",
+        "stdout": "example",
+        "success": false
+      }
+    },
+    "disconnect_ok": {
+      "tool": "disconnect_session",
+      "pretty": false,
+      "is_error": false,
+      "our_is_error": false,
+      "compare": "exact",
+      "shape": {
+        "disconnected": true,
+        "message": "example",
+        "mode": "example"
+      }
+    },
+    "workspace_summary_ok": {
+      "tool": "workspace_summary",
+      "pretty": false,
+      "is_error": false,
+      "our_is_error": false,
+      "compare": "superset",
+      "_note": "built by remote Python and passed through verbatim - Python json.dumps spacing (', ': '), NOT serde pretty",
+      "shape": {
+        "workspace_path": "example",
+        "workspace_name": "example",
+        "libraries": [
+          {
+            "name": "example",
+            "writable": false
+          },
+          {
+            "name": "example",
+            "writable": true,
+            "cell_count": 1,
+            "cells": [
+              {
+                "name": "example",
+                "views": [
+                  {
+                    "name": "example",
+                    "type": "example"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "workspace_summary_no_session": {
+      "tool": "workspace_summary",
+      "pretty": false,
+      "is_error": false,
+      "our_is_error": false,
+      "compare": "exact",
+      "_note": "Default isError and text match the installed reference; diagnostics are opt-in.",
+      "shape": {
+        "error": "example"
+      }
+    },
+    "execute_python_no_session": {
+      "tool": "execute_python",
+      "pretty": false,
+      "is_error": false,
+      "our_is_error": false,
+      "compare": "exact",
+      "_note": "our sentence carries the 'Call list_sessions to see available sessions.' tail; keys are what is compared",
+      "shape": {
+        "error": "example",
+        "success": false
+      }
+    }
+  },
+  "contract_cases": {
+    "11_search_docs_member_ranking": {
+      "_tool": "search_docs",
+      "_note": "Check result fields, document paths, descending scores and exact member ranking.",
+      "arguments": {
+        "query": "add_instance",
+        "limit": 5
+      },
+      "expect_kind": "array",
+      "expect_keys": [
+        "category",
+        "kind",
+        "module",
+        "name",
+        "path",
+        "score",
+        "summary"
+      ],
+      "expect_first_name": "keysight.ads.de.db_uu.Design.add_instance",
+      "expect_all_paths_prefixed": "docs:"
+    },
+    "12_get_docs_index": {
+      "_tool": "get_docs",
+      "_note": "The version field identifies the corpus serving the request.",
+      "arguments": {
+        "path": ""
+      },
+      "expect_kind": "object",
+      "expect_keys": [
+        "description",
+        "examples",
+        "guides",
+        "kind",
+        "modules",
+        "project",
+        "title",
+        "version"
+      ],
+      "expect_modules_min_count": 20
+    }
+  },
+  "_reference": "Installed ADS MCP behaviour; reference captures remain private.",
+  "_scope": "Field names, JSON value types, error flags and formatting. Example values are synthetic; no captured reply prose."
+}

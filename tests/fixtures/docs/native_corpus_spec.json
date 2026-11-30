@@ -1,0 +1,2493 @@
+{
+  "ads_version": "650.shp",
+  "index": {
+    "kind": "category"
+  },
+  "n_pages": 828,
+  "pages": {
+    "api": {
+      "kind": "category"
+    },
+    "api/keysight.ads.dds": {
+      "kind": "module"
+    },
+    "api/keysight.ads.dds.app": {
+      "kind": "module"
+    },
+    "api/keysight.ads.dds.app/Addon": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/AddonLocale": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/Classes": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/Enumerated Types": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/FileModifiedCallback": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/Functions": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/PopupCallback": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/WindowCallback": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/WindowChange": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/add_memory_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/add_user_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/enable_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/find_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/get_pyside_main_window": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/import_addon_as_module": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/is_alt_pressed": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/is_control_pressed": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/is_shift_pressed": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/register_file_modified_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/register_popup_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/register_window_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/remove_memory_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/remove_user_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/unregister_file_modified_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/unregister_popup_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.app/unregister_window_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.experimental": {
+      "kind": "module"
+    },
+    "api/keysight.ads.dds.experimental/API": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.experimental/DDSQtWidget": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.experimental/Functions": {
+      "kind": null
+    },
+    "api/keysight.ads.dds.experimental/rename_dataset_and_update_expressions": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/API": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/AntennaDepAxis": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/AntennaIndepAxis": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/AntennaPlot": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/AutoSequenceSettings": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/AxisOrientation": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/AxisTextProperties": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Box": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Circle": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Color": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/ComplexStringFormatOption": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/DDSFile": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/DensitySymbolType": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Equation": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/FillProperties": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Functions": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/GridType": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Group": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Legend": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/LimitLine": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/LimitLineType": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Line": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/LineMarker": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/LineMarkerSymbolProperties": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/LineMask": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/LineProperties": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/LineType": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Listing": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/MarkerMode": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/MarkerReadoutContentProperties": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/MarkerType": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/ObjectType": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Page": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/PaperSize": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Picture": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Point": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/PolarDepAxis": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/PolarIndepAxis": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/PolarPlot": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Polygon": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/PolygonMask": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Polyline": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/PolylineMask": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/PrinterOrientation": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/PyEquation": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Rect": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/RectAxis": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/RectMask": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/RectPlot": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Slider": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/SmithChart": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/SmithChartDepAxis": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/SmithChartIndepAxis": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Specification": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/StackedPlot": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/StringFormat": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/StringFormatOption": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/SymbolSpacing": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/SymbolType": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Text": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/TextAxis": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/TextProperties": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/TextTrace": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Trace": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/TraceLabelProperties": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/TraceMarker": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/TraceMarkerSymbol": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/TraceMarkerSymbolProperties": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/TraceType": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/UnitsStringOption": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Widget": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/Window": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/close_dds_file": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/get_dds_files": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/get_dds_path": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/init_dds_path": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/new_dds_file": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/open_dds_file": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/product_version": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/running_automation": {
+      "kind": null
+    },
+    "api/keysight.ads.dds/version": {
+      "kind": null
+    },
+    "api/keysight.ads.de": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.app": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.app/Action": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Actions and Menus": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Addon-class": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/AddonLocale": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Addons": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Application": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Button": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/DesignModifiedCallback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/DesignOpenedCallback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/DesignWindowCallback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/DesignWindowChange": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Dialog": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Experimental": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Menu": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/MenuBar": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/MenuState": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Other": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/PopupMenu": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Separator": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Widget": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Window": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Window and Design Callbacks": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/WindowDefinition": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/WindowType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/Windows and Widgets": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/add_memory_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/add_user_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/addon-function": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/create_layout_palette": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/create_schematic_palette": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/current_window": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/current_window_definition": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/dds.exec_python": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/enable_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/exit_application": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/experimental.WorkspaceItem": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/experimental.selected_workspace_item_types": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/experimental.selected_workspace_items": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/find_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/find_windows_by_type": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/get_design_in_dbu_from_window": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/get_design_in_uu_from_window": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/import_addon_as_module": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/is_design_window": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/main_window": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/prompt_and_save_modified_workspace": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/register_design_modified_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/register_design_opened_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/register_design_window_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/remove_memory_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/remove_user_addon": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/unregister_design_modified_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/unregister_design_opened_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/unregister_design_window_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/window.main_pyside_widget": {
+      "kind": null
+    },
+    "api/keysight.ads.de.app/window_definition_by_type": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.db/AlignmentType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/AppParam": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/AppProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ArcOrientation": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/BendStyle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/BooleanProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/CapStyle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/CompoundForm": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ConstForm": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/CornerType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/CurveInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/DesignPreference": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/DesignPreferences": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/DoubleProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/DoubleRangeProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Edge": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/EndCapType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/EnumProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ExpressionContext": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/FloatProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/FloatRangeProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Form": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Formset": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/GenPolygon": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/GenPolygonWithHoles": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/GenPolyline": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Geometry": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/HierProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/IntProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/IntRangeProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/LayerAlignmentInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/LayerMap": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/LayerPosition": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/LibDesignPreference": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/LibDesignPreferences": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/LibDsnPrefIndex": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/LineInfoEnd": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/LineTypeInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/MatrixForTransform": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelCb": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelCbAEL": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelCbBase": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelCbType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelDef": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelDefAEL": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelDefBase": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelParam": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelParamType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ModelUnitType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Models, Parameters, and Forms": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/NetlistInstance": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/NetlistNode": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/NullForm": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/OAParam": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/OAParamType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Outline": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/PCellDesignInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Param": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamBase": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamCompound": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamItem": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamItemCompound": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamItemConst": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamItemNull": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamItemRepeated": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamItemString": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamNonRepeated": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/ParamRepeated": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Preferences": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/PropIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/PropType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Properties": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Property": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/RepeatedForm": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Smart Mount": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/SmartMountPCellDesignBuilder": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/SmartMountPCellDesignInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/StandardInstance": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/StringForm": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/StringFormWithAELCallbacks": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/StringFormWithCallbacks": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/StringProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TeardropDefinition": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TeardropDefinitionAngle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TeardropDefinitionHeight": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TeardropDefinitionWidth": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TeardropLineInfo.End": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TeardropTouching": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Teardrops": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TimeParam": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TimeProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TimeRangeProp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/TouchType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/Transform": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/VirtualLayerInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/WrkDesignPreference": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/WrkDesignPreferences": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/WrkDsnPrefIndex": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/_parameters.ParamBaseCollection": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/_parameters.VarParamCollection": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/_parameters._RepeatParamCollection": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/_parameters._RepeatParamItemCollection": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/add_variable_to_var_instance": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/compound_param": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/const_param": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/get_ui_indexed_parameter_ui_string": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/global_model_lib": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/invoke_parameter_changed_callback": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/repeated_param": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/std_string_param": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/string_param": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/update_pcell_params_and_maybe_relocate_in_layout": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db/update_pcell_params_and_relocate_touching": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_dbu": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.db_dbu/API": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_dbu/DbBox": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.db_uu/AnnotData": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ApolloObject": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/AppObject": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/AppObjectIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Arc": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ArrayInst": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/AssignmentDef": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/AttrDisplay": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/AttrType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/BlockObject": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Bondwire": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/BundleNet": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/BundleTerm": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/BusNet": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/BusNetBit": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/BusTerm": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/BusTermBit": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/CompositeDesignIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/CompositeObject": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ConnectivityOptions": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ConstructionLine": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/CustomVia": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Database Objects": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Design": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/DesignAttrType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/DesignBuffer": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/DesignEditor": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/DesignFigGroupIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/DesignMode": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Designs": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Donut": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Dot": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/EMBoundaryWalls": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Ellipse": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/EquivalentItemLoc": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/EvalText": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Fig": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/FigGroup": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/FigGroupMem": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Geometry Helpers": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Group": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/GroupMember": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstAttrDisplay": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstAttrType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstPin": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstPinIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstPropDisplay": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstTerm": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstTermAttrType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstTermIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Instance": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstanceIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InstanceSwapType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Interconnect": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InterconnectDesignIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/InterconnectInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Iterators": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Keepout": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/LayerId": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/LimitRegionOption": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Line": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/LineThickness": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/MirrorType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/MomentumMesh": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Net": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/NetAnnotData": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/NetAttrType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/NetIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Orientation": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PCBBase": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PCBPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PCBVia": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PCellInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PCellType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Path": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PathSeg": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PathStyle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Pin": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PinAnnotData": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PinFig": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PinFigIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PinIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PlacementStatus": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Plane": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PlaneInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Polygon": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Polyline": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/PropDisplay": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Rect": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Ref": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/RefIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ScalarInst": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ScalarNet": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ScalarTerm": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/SecondaryTermInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/SelectMode": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/SelectedObjectIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Shape": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ShapeIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ShapeIterNetOption": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ShapeOption": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/SignalType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/StackedPCBVia": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/StdVia": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Teardrop": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TeardropAngle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TeardropDefinitionStyle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TeardropHeight": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TeardropOffset": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TeardropTouch": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TeardropValueUnits": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Teardrops": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Term": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TermAttrType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TermId": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TermIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TermType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Text": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TextAlignment": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TextAttributes": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TextBase": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TextDisplay": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TextDisplayFormat": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TextDisplayIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/TextOverride": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/VectorInst": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/VectorInstBit": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/Via": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ViaElement": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ViaIter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/ViaIterNetOptions": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/WhichConnection": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/_db_x.SmartMountInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/calculate_shape_area": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/calculate_shape_length": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/calculate_shape_perimeter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/copy_design": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/create_layout": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/create_schematic": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/create_symbol": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/design_saving": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/find_instance": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/get_view_name_for_sub_design": {
+      "kind": null
+    },
+    "api/keysight.ads.de.db_uu/open_design": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.cdf": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.cdf/CDF": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/CDFBase": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/CellCDF": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/InstanceParams": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/LibraryCDF": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/ManagedCDF": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/ParamDef": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/ParamType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/ParamUnits": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/ScratchCDF": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/SimInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/ViewInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/cell_cdf": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/find_cell_cdf": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/find_library_cdf": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.cdf/library_cdf": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.commands/CommandEvent": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/CommandHandle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/CommandInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/CommandKeyEvent": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/CommandPreprocessEvent": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/CommandPreprocessResult": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/CommandTrackingEvent": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/Design Commands": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/DesignTrackingPainter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/get_active_command_handle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.commands/start_design_command": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.generate_symbol": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.generate_symbol/OrderType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.generate_symbol/Symbol Generator": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.generate_symbol/SymbolGenerator": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.handles": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.handles/Component Handles": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.handles/DesignWidget": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.handles/Handle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.handles/create_custom_handle_for_instance": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.handles/register_handle_generator": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.handles/unregister_handle_generators_for_library": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.lpp": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.lpp/Layer/Purpose Pairs": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.lpp/LppDb": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.lpp/LppFillMode": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.lpp/LppFillPattern": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.lpp/LppItem": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.lpp/LppLineStyle": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.netlist_helper": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.netlist_helper/Netlist Utilities": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.netlist_helper/NetlistStringBuilder": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.notebook": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.notebook/Notebook": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.notebook/PrintTextAlignment": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.polygon_utils": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.polygon_utils/Oversizer": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.polygon_utils/Polygon Utilities": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.polygon_utils/PolygonOversizer": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.polygon_utils/PolygonVertexToArcConverter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.polygon_utils/ShapeOversizer": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.polygon_utils/ShapeVertexToArcConverter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.polygon_utils/VertexToArcConverter": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.polygon_utils/convert_vertices_to_arcs": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.polygon_utils/oversize": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.text_maker": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.experimental.text_maker/Text Maker": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental.text_maker/TextMaker": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/Config Views": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/ConfigData": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/Design Builder": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/DesignBuilder": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/PathKey": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/Polygon Utilities": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/create_config_view": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/merge_polygons_curved_dbu": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/merge_polygons_curved_uu": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/merge_polygons_dbu": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/merge_polygons_uu": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/open_config_view": {
+      "kind": null
+    },
+    "api/keysight.ads.de.experimental/pro_view.create_pro_view": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.tech.nested": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.tech.nested/LayerMap": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.nested/Layers": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.nested/find_layer_map": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.tech.pads/Antipad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/ChamferedRectPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/CircularPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/DonutPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/DrillType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/LayerMatcher": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/LengthValue": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/MaskExpansion": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/MatchLayerById": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/MatchLayerByName": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/MatchLayerFromBottomOfBoard": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/MatchLayerFromTopOfBoard": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/NGonPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/NoPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/OblongPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/OctagonalPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/Pad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/PadLayerEntry": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/Padstack": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/Padstacks": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/RectangularPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/RoundedRectPad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/SquarePad": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/Thermal": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.pads/ViaPadDrill": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule": {
+      "kind": "module"
+    },
+    "api/keysight.ads.de.tech.rule/ClearanceRule": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/DefaultScope": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/DifferentNetScope": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/LineTypeScope": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/NetClassScope": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/NetScope": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/RuleScope": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/Rules": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/SameNetScope": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/ScopeType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/StackedViaRule": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/TeardropRule": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech.rule/ViaRule": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/Bondwire Profiles": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/BondwireMetalModelType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/BondwireProfile": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/BondwireShapeVertex": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/BondwireVertexReference": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/BondwireVertexType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/DerivedLayer": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/InteropType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/Layer": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LayerOp": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LayerSlice": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/Layers": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/Line Items": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LineClearance": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LineCorner": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LineCornerType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LineEndType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LineItem": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LineStripItem": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LineStripSpacingType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/LineTypeSimulationModel": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/OAMaterial": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/PhysicalLayer": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/ProcessRole": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/ProfileLengthValue": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/Purpose": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/SmartMountAlignmentType": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/SmartMountMappingOption": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/SmartMountSettings": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/SmartMountSubtype": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/Tech": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/Technology": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/create_tech": {
+      "kind": null
+    },
+    "api/keysight.ads.de.tech/delete_tech": {
+      "kind": null
+    },
+    "api/keysight.ads.de/ADS Application Environment": {
+      "kind": null
+    },
+    "api/keysight.ads.de/ADS Workspace Components": {
+      "kind": null
+    },
+    "api/keysight.ads.de/BoxF": {
+      "kind": null
+    },
+    "api/keysight.ads.de/Cell": {
+      "kind": null
+    },
+    "api/keysight.ads.de/CellviewRef": {
+      "kind": null
+    },
+    "api/keysight.ads.de/CellviewRefLike": {
+      "kind": null
+    },
+    "api/keysight.ads.de/Collections": {
+      "kind": null
+    },
+    "api/keysight.ads.de/DMContainer": {
+      "kind": null
+    },
+    "api/keysight.ads.de/DMData": {
+      "kind": null
+    },
+    "api/keysight.ads.de/DMFile": {
+      "kind": null
+    },
+    "api/keysight.ads.de/DMFileLocker": {
+      "kind": null
+    },
+    "api/keysight.ads.de/DMLockStatus": {
+      "kind": null
+    },
+    "api/keysight.ads.de/Design Hierarchy": {
+      "kind": null
+    },
+    "api/keysight.ads.de/DesignHierarchy": {
+      "kind": null
+    },
+    "api/keysight.ads.de/Geometry": {
+      "kind": null
+    },
+    "api/keysight.ads.de/ItemEditMode": {
+      "kind": null
+    },
+    "api/keysight.ads.de/ItemInfo": {
+      "kind": null
+    },
+    "api/keysight.ads.de/LCVName": {
+      "kind": null
+    },
+    "api/keysight.ads.de/LibDef": {
+      "kind": null
+    },
+    "api/keysight.ads.de/LibDefList": {
+      "kind": null
+    },
+    "api/keysight.ads.de/LibDefListMem": {
+      "kind": null
+    },
+    "api/keysight.ads.de/LibDefListRef": {
+      "kind": null
+    },
+    "api/keysight.ads.de/Library": {
+      "kind": null
+    },
+    "api/keysight.ads.de/LibraryMode": {
+      "kind": null
+    },
+    "api/keysight.ads.de/NS": {
+      "kind": null
+    },
+    "api/keysight.ads.de/Namespace": {
+      "kind": null
+    },
+    "api/keysight.ads.de/PointDBU": {
+      "kind": null
+    },
+    "api/keysight.ads.de/PointF": {
+      "kind": null
+    },
+    "api/keysight.ads.de/PointMKS": {
+      "kind": null
+    },
+    "api/keysight.ads.de/PointUU": {
+      "kind": null
+    },
+    "api/keysight.ads.de/Smart Package": {
+      "kind": null
+    },
+    "api/keysight.ads.de/View": {
+      "kind": null
+    },
+    "api/keysight.ads.de/Workspace": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.IndexedMutableCollectionAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.IndexedReadableCollectionAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.IndexedSettableCollectionAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.ListRefAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.NamedAndIndexedSettableCollectionAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.NamedIndexedListRefAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.NamedListRefAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.NamedMutableCollectionAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.NamedReadableCollectionAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.NamedReadableListRefAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.NamedSettableCollectionAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.ReadableCollectionAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_list_like.ReadableListRefAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_nameditemcollection.NamedItemCollection": {
+      "kind": null
+    },
+    "api/keysight.ads.de/_nameditemcollection.NamedItemCollectionAbc": {
+      "kind": null
+    },
+    "api/keysight.ads.de/active_workspace": {
+      "kind": null
+    },
+    "api/keysight.ads.de/add_model_definition": {
+      "kind": null
+    },
+    "api/keysight.ads.de/add_smart_package": {
+      "kind": null
+    },
+    "api/keysight.ads.de/cellview_exists": {
+      "kind": null
+    },
+    "api/keysight.ads.de/close_library": {
+      "kind": null
+    },
+    "api/keysight.ads.de/close_library_if_open": {
+      "kind": null
+    },
+    "api/keysight.ads.de/close_workspace": {
+      "kind": null
+    },
+    "api/keysight.ads.de/copy_library": {
+      "kind": null
+    },
+    "api/keysight.ads.de/create_new_library": {
+      "kind": null
+    },
+    "api/keysight.ads.de/create_tech": {
+      "kind": null
+    },
+    "api/keysight.ads.de/create_workspace": {
+      "kind": null
+    },
+    "api/keysight.ads.de/dbu": {
+      "kind": null
+    },
+    "api/keysight.ads.de/delete_tech": {
+      "kind": null
+    },
+    "api/keysight.ads.de/design_exists": {
+      "kind": null
+    },
+    "api/keysight.ads.de/designs_have_different_parameters": {
+      "kind": null
+    },
+    "api/keysight.ads.de/directory_is_workspace": {
+      "kind": null
+    },
+    "api/keysight.ads.de/directory_might_be_workspace": {
+      "kind": null
+    },
+    "api/keysight.ads.de/find_equivalent_design": {
+      "kind": null
+    },
+    "api/keysight.ads.de/find_inst_in_associated_schematic": {
+      "kind": null
+    },
+    "api/keysight.ads.de/find_inst_in_schematic_hierarchy": {
+      "kind": null
+    },
+    "api/keysight.ads.de/format_number": {
+      "kind": null
+    },
+    "api/keysight.ads.de/generate_netlist": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_cell_module": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_hierarchy_from_config_view": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_hierarchy_from_current_expr_context": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_library_module": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_open_library": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_open_writable_library_names": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_path_for_use_in_library_definition_file": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_path_to_open_library": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_smart_package_module": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_view_module": {
+      "kind": null
+    },
+    "api/keysight.ads.de/get_view_name_for_sub_design_from_hierarchy": {
+      "kind": null
+    },
+    "api/keysight.ads.de/hpeesof_path": {
+      "kind": null
+    },
+    "api/keysight.ads.de/is_open_library_in_workspace": {
+      "kind": null
+    },
+    "api/keysight.ads.de/is_pde_app": {
+      "kind": null
+    },
+    "api/keysight.ads.de/library_exists_at_path": {
+      "kind": null
+    },
+    "api/keysight.ads.de/library_is_open": {
+      "kind": null
+    },
+    "api/keysight.ads.de/library_is_read_only": {
+      "kind": null
+    },
+    "api/keysight.ads.de/open_workspace": {
+      "kind": null
+    },
+    "api/keysight.ads.de/product_version": {
+      "kind": null
+    },
+    "api/keysight.ads.de/remove_smart_package": {
+      "kind": null
+    },
+    "api/keysight.ads.de/running_automation": {
+      "kind": null
+    },
+    "api/keysight.ads.de/unarchive_file": {
+      "kind": null
+    },
+    "api/keysight.ads.de/update_design_parameters_to_match_other_design": {
+      "kind": null
+    },
+    "api/keysight.ads.de/uu": {
+      "kind": null
+    },
+    "api/keysight.ads.de/version": {
+      "kind": null
+    },
+    "api/keysight.ads.de/workspace_is_open": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools": {
+      "kind": "module"
+    },
+    "api/keysight.ads.emtools/Classes": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools/EM Setup": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools/EmproSetup": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools/General": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools/create_empro_view": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools/find_emsetup_view_name": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools/get_substrate_info": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools/update_empro_view": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools/version": {
+      "kind": null
+    },
+    "api/keysight.ads.emtools/xxPro": {
+      "kind": null
+    },
+    "api/keysight.ads.subst": {
+      "kind": "module"
+    },
+    "api/keysight.ads.subst/BoundingAreaLayerType": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/ConductorParamType": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/DielectricLossType": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/HorizontalItem": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/InterfaceItem": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/InterfaceItem.Purpose": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/LayerItem": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/Material": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/MaterialItem": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/Materials": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/Other": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/Roughness": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/RoughnessModelType": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/SemiconductorDoping": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/Substrate": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/Substrate and Materials": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/SubstrateConductor": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/SubstrateDielectric": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/SubstrateItem": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/SubstrateItem.AlignPosition": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/SubstrateItem.AlignType": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/SubstrateMaterial": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/SubstrateSemiconductor": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/SubstrateSuperconductor": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/Unit": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/VerticalItem": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/ViaItem": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/ViaItem.DepletionMode": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/ViaItem.PinSide": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/close_substrate": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/copy_predefined_materials": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/create_substrate": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/create_substrate_from_template": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/delete_substrate": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/get_conductor_names": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/get_dielectric_names": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/get_roughness_names": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/get_semiconductor_names": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/get_superconductor_names": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/get_unit": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/load_materials": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/open_substrate": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/save_materials": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/save_substrate": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/substrate.VerticalItem.ModelType": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/substrate_exists": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/ui_unit_name": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/unit_conversion_factor": {
+      "kind": null
+    },
+    "api/keysight.ads.subst/unit_name": {
+      "kind": null
+    },
+    "design": {
+      "kind": "category"
+    },
+    "design/connectivity": {
+      "kind": "guide"
+    },
+    "design/create-design": {
+      "kind": "guide"
+    },
+    "design/design-builder": {
+      "kind": "guide"
+    },
+    "design/design_verification": {
+      "kind": "guide"
+    },
+    "design/geometry": {
+      "kind": "guide"
+    },
+    "design/instances": {
+      "kind": "guide"
+    },
+    "design/parameters": {
+      "kind": "guide"
+    },
+    "design/transactions": {
+      "kind": "guide"
+    },
+    "design/workspace-and-library": {
+      "kind": "guide"
+    },
+    "examples/design_creation/ex_create_layout": {
+      "kind": "example"
+    },
+    "examples/design_creation/ex_create_schematic": {
+      "kind": "example"
+    },
+    "examples/design_creation/ex_create_sim_and_plot": {
+      "kind": "example"
+    },
+    "examples/design_elements/ex_lpf": {
+      "kind": "example"
+    },
+    "examples/design_elements/ex_move": {
+      "kind": "example"
+    },
+    "examples/design_elements/ex_place_text": {
+      "kind": "example"
+    },
+    "examples/design_elements/ex_plane_editing": {
+      "kind": "example"
+    },
+    "examples/design_elements/ex_polygon": {
+      "kind": "example"
+    },
+    "examples/design_elements/ex_traversing_hierarchy": {
+      "kind": "example"
+    },
+    "examples/parameters/ex_cdf": {
+      "kind": "example"
+    },
+    "examples/parameters/ex_itemdef": {
+      "kind": "example"
+    },
+    "examples/parameters/ex_model": {
+      "kind": "example"
+    },
+    "examples/parameters/ex_parameters": {
+      "kind": "example"
+    },
+    "examples/parameters/ex_properties": {
+      "kind": "example"
+    },
+    "examples/parameters/ex_text_form": {
+      "kind": "example"
+    },
+    "examples/parameters/ex_working_with_var": {
+      "kind": "example"
+    },
+    "examples/pepro/ex_create_and_run_selected_nets_analysis": {
+      "kind": "example"
+    },
+    "examples/pepro/ex_create_and_run_thermal_analysis": {
+      "kind": "example"
+    },
+    "examples/pepro/ex_create_pepro_view": {
+      "kind": "example"
+    },
+    "examples/pepro/ex_run_pepro_sim": {
+      "kind": "example"
+    },
+    "examples/pysubst/docs/examples/ex_make_substrate": {
+      "kind": "example"
+    },
+    "examples/pysubst/docs/examples/ex_substrate_strip_height": {
+      "kind": "example"
+    },
+    "examples/pysubst/docs/examples/ex_substrate_with_layout": {
+      "kind": "example"
+    },
+    "examples/rfpro/ex_convert_emsetup_to_rfpro_view": {
+      "kind": "example"
+    },
+    "examples/rfpro/ex_create_rfpro_view": {
+      "kind": "example"
+    },
+    "examples/rfpro/ex_get_emsetup_substrate_info": {
+      "kind": "example"
+    },
+    "examples/technology/ex_nested": {
+      "kind": "example"
+    },
+    "examples/technology/ex_padstack": {
+      "kind": "example"
+    },
+    "examples/technology/ex_rules": {
+      "kind": "example"
+    },
+    "examples/translators/ex_translate_dxf": {
+      "kind": "example"
+    },
+    "examples/translators/ex_translate_gbr": {
+      "kind": "example"
+    },
+    "examples/translators/ex_translate_gds": {
+      "kind": "example"
+    },
+    "examples/ui/ex_context_menu": {
+      "kind": "example"
+    },
+    "examples/ui/ex_design_command": {
+      "kind": "example"
+    },
+    "examples/ui/ex_menu_addon": {
+      "kind": "example"
+    },
+    "examples/ui/ex_place_unplaced_item_cmd": {
+      "kind": "example"
+    },
+    "examples/ui/ex_pyside": {
+      "kind": "example"
+    },
+    "examples/utility/ex_calling_ael_and_python": {
+      "kind": "example"
+    },
+    "examples/utility/ex_smart_pkg": {
+      "kind": "example"
+    },
+    "examples/utility/ex_xml_rpc": {
+      "kind": "example"
+    },
+    "examples/workspace/ex_workspace": {
+      "kind": "example"
+    },
+    "getting-started": {
+      "kind": "category"
+    },
+    "getting-started/ael-bridge": {
+      "kind": "guide"
+    },
+    "getting-started/environment": {
+      "kind": "guide"
+    },
+    "getting-started/execution-modes": {
+      "kind": "guide"
+    },
+    "getting-started/first-script": {
+      "kind": "guide"
+    },
+    "index": {
+      "kind": "category"
+    },
+    "simulation": {
+      "kind": "category"
+    },
+    "simulation/nexus-handoff": {
+      "kind": "guide"
+    },
+    "simulation/results": {
+      "kind": "guide"
+    },
+    "simulation/run": {
+      "kind": "guide"
+    },
+    "simulation/setup": {
+      "kind": "guide"
+    },
+    "skills/create-design": {
+      "kind": "skill"
+    },
+    "skills/open-workspace": {
+      "kind": "skill"
+    },
+    "skills/simulate-and-plot": {
+      "kind": "skill"
+    },
+    "system/instructions": {
+      "kind": null
+    },
+    "technology": {
+      "kind": "category"
+    },
+    "technology/layers": {
+      "kind": "guide"
+    },
+    "technology/substrates": {
+      "kind": "guide"
+    },
+    "troubleshooting": {
+      "kind": "category"
+    },
+    "troubleshooting/app-mode-errors": {
+      "kind": "guide"
+    },
+    "troubleshooting/component-discovery": {
+      "kind": "guide"
+    },
+    "troubleshooting/import-errors": {
+      "kind": "guide"
+    },
+    "troubleshooting/simulation-errors": {
+      "kind": "guide"
+    },
+    "troubleshooting/transaction-errors": {
+      "kind": "guide"
+    },
+    "troubleshooting/workspace-errors": {
+      "kind": "guide"
+    }
+  }
+}

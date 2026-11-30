@@ -1,0 +1,4 @@
+# Optional Linux developer-test backports, installed by the target ADS DE Python.
+# These packages are not SDK/solver dependencies and are not bundled in releases.
+pysqlite3-binary==0.5.4.post2
+tomli==2.4.0; python_version < "3.11"

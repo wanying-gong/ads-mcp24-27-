@@ -1,0 +1,48 @@
+# 运行期产物
+#
+# `/work/`、`/corpus/` 和 `/dist/` 为仓库根目录下的生成文件。
+# 不带锚定时 gitignore 会匹配**任意层级**的同名目录 —— 任何一层里真实存在的
+# `work/`(源码)或 `corpus/` 会被一起忽略掉,而且是静默地消失,`git status` 永远看不见。
+# 仓库其他位置的同名源码目录仍可跟踪。
+/work/
+__pycache__/
+*.pyc
+.pytest_cache/
+# P4 Rust 构建产物
+mcp/target/
+# P2 生成的文档语料(由 tools/build_docs_corpus.py 可重生成)
+/corpus/
+# 自研前端的临时输出
+/dist/
+# Source archive integrity metadata is generated, not authored source.
+/SOURCE_SHA256SUMS.txt
+
+# Private research and pre-cleanup snapshots. Never part of a source export.
+/.local/
+# Client profiles are generated for each machine; do not commit active configuration.
+/.vscode/mcp.json
+
+# ADS 在 cwd 里落下的会话配置(启动 ADS 时 cwd=仓库根目录)。
+# 这些名字与 tools/verify_clean_tree.py 的 ADS_EXACT/ADS_GLOBS 一一对应:被忽略不等于干净,
+# 但至少要保证它们不会污染 `git status`,让门禁成为唯一的裁判。
+de_sim.cfg
+hpeesofsim.cfg
+cds.lib
+ads.cfg
+hfss.cfg
+# 不带结尾斜杠:ADS 留下的既可能是目录(`foo_wrk/`、`foo.ds_dir/`)也可能以文件形式落下。
+*_wrk
+*.aedb
+*.ds_dir
+
+# 任何目录下被误留在工作树里的日志与依赖/打包垃圾
+*.log
+node_modules/
+.venv/
+*.egg-info/
+.DS_Store
+
+
+# 桥接插件(addon)以 cwd=compat/ 运行时落下的 stage/log 文件 —— 运行期产物,不是源码。
+# `/work/` 锚定到根之后必须显式列出,否则它们会变成未跟踪垃圾出现在 `git status` 里。
+compat/work/

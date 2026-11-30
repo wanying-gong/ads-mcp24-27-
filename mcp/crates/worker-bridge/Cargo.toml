@@ -1,0 +1,19 @@
+[package]
+name = "worker-bridge"
+description = "Spawn and supervise the Python worker that owns the rpyc connection to an ADS session."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+host-platform.workspace = true
+ads-protocol.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+libc.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt-multi-thread", "macros", "process"] }

@@ -1,0 +1,33 @@
+name: Source checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: cargo test --workspace --locked
+        working-directory: mcp
+      - run: python -m pip install --target work/runtime-dependencies -r tools/dependencies.txt
+      - run: python -m unittest discover -s tests -p test_windows_support.py -v
+        env:
+          PYTHONPATH: work/runtime-dependencies
+      - run: python tools/export_source.py --check-only
+
+  public-projection:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y xvfb
+      - run: cargo fetch --locked
+        working-directory: mcp
+      - run: python tools/verify_public_projection.py

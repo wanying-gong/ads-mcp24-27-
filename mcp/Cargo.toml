@@ -1,0 +1,34 @@
+[workspace]
+resolver = "2"
+members = ["crates/host-platform", "crates/ads-protocol", "crates/tool-surface", "crates/worker-bridge", "crates/docs-index", "crates/ads-mcp-classic"]
+
+# Shared dependencies for the MCP server and its workspace crates.
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+
+[workspace.dependencies]
+host-platform = { path = "crates/host-platform" }
+ads-protocol = { path = "crates/ads-protocol" }
+tool-surface = { path = "crates/tool-surface" }
+worker-bridge = { path = "crates/worker-bridge" }
+docs-index = { path = "crates/docs-index" }
+# Bundled SQLite so the FTS5 corpus works the same on any host, without depending on
+# whatever libsqlite3 (or lack of FTS5) the distro ships.
+rusqlite = { version = "0.37", features = ["bundled"] }
+rmcp = { version = "=1.6.0", features = ["server", "client", "macros", "transport-io"] }
+tokio = { version = "=1.52.3", features = ["rt-multi-thread", "macros", "io-std", "io-util", "time", "sync", "process", "signal"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "=1.0.149", features = ["float_roundtrip"] }
+schemars = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "registry"] }
+libc = "=0.2.191"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

@@ -1,0 +1,33 @@
+[package]
+name = "ads-mcp-classic"
+description = "MCP front-end for Keysight ADS design sessions (independent reimplementation)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ads-mcp-classic"
+path = "src/main.rs"
+
+[dependencies]
+host-platform.workspace = true
+ads-protocol.workspace = true
+tool-surface.workspace = true
+worker-bridge.workspace = true
+docs-index.workspace = true
+rusqlite.workspace = true
+rmcp.workspace = true
+tokio.workspace = true
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+libc.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lib]
+name = "ads_mcp_classic"
+path = "src/lib.rs"
