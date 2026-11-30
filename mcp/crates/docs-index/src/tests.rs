@@ -1068,6 +1068,7 @@ fn index_carries_the_stock_key_set_including_guides_examples_version() {
             .any(|m| m == "keysight.ads.de.db_uu"),
         "an example must name the modules its code touches: {ex}"
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1115,6 +1116,7 @@ fn a_bogus_path_resolves_to_nothing_not_to_a_lookalike_member() {
         index.get("api/keysight.ads.dds/Page").unwrap().is_some(),
         "segment-boundary match still works"
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1173,6 +1175,7 @@ fn index_lists_public_modules_only_but_still_resolves_private_ones() {
             .any(|h| h.name == "_pde_app.CommandClickType"),
         "private members must stay searchable"
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1231,6 +1234,7 @@ fn every_module_the_index_advertises_can_be_fetched() {
             entry.path
         );
     }
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1246,6 +1250,7 @@ fn search_puts_the_exact_member_name_first() {
         "score is higher-is-better like stock: {}",
         hits[0].score
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1272,6 +1277,7 @@ fn search_hits_carry_the_stock_fields_and_round_trip_through_get() {
             hit.path
         );
     }
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1293,6 +1299,7 @@ fn kind_and_module_filters_narrow_the_result() {
         "{:?}",
         db_uu.iter().map(|h| &h.module).collect::<Vec<_>>()
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1322,6 +1329,7 @@ fn get_empty_path_is_the_module_index() {
         !modules.iter().any(|m| m.name.is_empty()),
         "modules with no name must not be listed"
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1361,6 +1369,7 @@ fn get_member_is_plain_text_and_get_module_is_a_json_object() {
         matches!(page, Doc::Page { .. }),
         "a guide page with no members is a Page: {page:?}"
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1369,6 +1378,7 @@ fn unknown_path_is_none_so_the_caller_can_use_the_stock_message() {
     let dir = fixture("miss");
     let index = DocsIndex::open(&dir).unwrap();
     assert!(index.get("does/not/exist").unwrap().is_none());
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1403,6 +1413,7 @@ fn meta_survives_the_round_trip() {
     let index = DocsIndex::open(&dir).unwrap();
     assert_eq!(index.meta.ads_version, "999.test");
     assert_eq!(index.meta.n_members, 3);
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1461,6 +1472,7 @@ fn displayed_scores_preserve_public_api_priority_over_private_name_matches() {
         hits[0].score >= hits[1].score,
         "scores contradict API priority: {hits:?}"
     );
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -1526,6 +1538,7 @@ fn a_private_twin_cannot_crowd_out_the_public_class() {
         Some("keysight.ads.de.db_uu._db_x.MomentumMesh"),
         "an exact query must not be suppressed by the private penalty"
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1581,6 +1594,7 @@ fn hits_are_diversified_by_leaf_name() {
         "the class must survive the crowding: {:?}",
         hits.iter().map(|h| &h.name).collect::<Vec<_>>()
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1635,6 +1649,7 @@ fn the_rare_word_beats_the_common_one() {
         "the rare token must decide: {:?}",
         hits.iter().map(|h| &h.name).collect::<Vec<_>>()
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1679,6 +1694,7 @@ fn an_exact_name_query_finds_its_row_even_when_bm25_loses_it() {
         "the class itself must come first: {:?}",
         hits.iter().map(|h| &h.name).collect::<Vec<_>>()
     );
+    drop(index);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
@@ -1735,6 +1751,7 @@ fn public_reexports_require_a_known_module_and_keep_the_complete_member_name() {
         .get("api/keysight.ads.dds/Polyline")
         .unwrap()
         .is_some());
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -1768,6 +1785,7 @@ fn user_unit_twins_win_generic_queries_but_explicit_database_units_still_work() 
     assert_eq!(generic[0].name, docs[1].name);
     let explicit = index.search(docs[0].name, None, None, 5).unwrap();
     assert_eq!(explicit[0].name, docs[0].name);
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -1928,6 +1946,7 @@ fn filler_words_do_not_outrank_the_design_operation_in_legacy_modules() {
         let hits = index.search(query, None, None, 5).unwrap();
         assert_eq!(hits[0].name, expected, "{query}: {hits:?}");
     }
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -1979,6 +1998,7 @@ fn unqualified_topics_prefer_entry_points_but_exact_properties_still_resolve() {
         let hits = index.search(query, None, None, 5).unwrap();
         assert_eq!(hits[0].name, expected, "{query}: {hits:?}");
     }
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2014,6 +2034,7 @@ fn conceptual_queries_recall_legacy_abbreviations_without_body_matches() {
         let hits = index.search(query, None, None, 5).unwrap();
         assert_eq!(hits[0].name, expected, "{query}: {hits:?}");
     }
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2045,6 +2066,7 @@ fn format_qualifiers_keep_legacy_report_preferences_below_format_documentation()
         .search("report results to csv", None, None, 5)
         .unwrap();
     assert_eq!(hits[0].name, rows[1].0, "{hits:?}");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2096,6 +2118,7 @@ fn two_segment_data_packages_resolve_own_reexports_without_cross_package_matches
         .get("api/keysight.missing/read_file")
         .unwrap()
         .is_none());
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2174,6 +2197,7 @@ fn inherited_aliases_do_not_hide_the_base_operation() {
         exact[0].name,
         "example.api.Other.invoke_parameter_changed_callback"
     );
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2214,6 +2238,7 @@ fn requested_file_formats_do_not_return_unrelated_files_when_undocumented() {
             "{query} returned unrelated matches: {hits:?}"
         );
     }
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2255,6 +2280,7 @@ fn format_evidence_in_document_body_is_kept_without_generic_report_noise() {
             "{query}: {hits:?}"
         );
     }
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2280,6 +2306,7 @@ fn exact_api_names_and_camel_case_format_evidence_are_preserved() {
             "{query}: {hits:?}"
         );
     }
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2339,6 +2366,7 @@ fn intent_exact_module_title_is_recalled_before_descendant_members() {
     let index = DocsIndex::open(&dir).unwrap();
     let hits = index.search("example", None, None, 25).unwrap();
     assert_eq!(hits[0].name, "reference/example/index.html", "{hits:?}");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2367,6 +2395,7 @@ fn intent_run_simulation_credits_the_simulator_owner() {
     let index = DocsIndex::open(&dir).unwrap();
     let hits = index.search("run a simulation", None, None, 25).unwrap();
     assert_eq!(hits[0].name, "example.CircuitSimulator.run", "{hits:?}");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2390,6 +2419,7 @@ fn intent_conceptual_pcell_query_is_not_a_predicate_question() {
         .search("example.ModelParam.is_ignored_by_pcell", None, None, 25)
         .unwrap();
     assert_eq!(exact[0].name, "example.ModelParam.is_ignored_by_pcell");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2418,6 +2448,7 @@ fn intent_instance_properties_start_at_the_named_class() {
         .search("example.Instance.props", None, None, 25)
         .unwrap();
     assert_eq!(exact[0].name, "example.Instance.props");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2441,6 +2472,7 @@ fn intent_file_operations_do_not_mean_reading_an_option_property() {
         .search("example.Config.write_file", None, None, 25)
         .unwrap();
     assert_eq!(exact[0].name, "example.Config.write_file");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2466,6 +2498,7 @@ fn intent_application_state_is_not_job_state() {
         .search("is the application running", None, None, 25)
         .unwrap();
     assert_eq!(hits[0].name, "example.is_pde_app", "{hits:?}");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2489,6 +2522,7 @@ fn intent_technology_recall_keeps_legacy_tech_spelling() {
     let index = DocsIndex::open(&dir).unwrap();
     let hits = index.search("Technology file", None, None, 25).unwrap();
     assert_eq!(hits[0].name, "example.Library.tech", "{hits:?}");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2512,6 +2546,7 @@ fn intent_literal_matrix_reader_beats_an_equivalent_file_format() {
     let index = DocsIndex::open(&dir).unwrap();
     let hits = index.search("read s parameters", None, None, 25).unwrap();
     assert_eq!(hits[0].name, "example.SMatrixIOReadOptions", "{hits:?}");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2546,6 +2581,7 @@ fn intent_options_methods_do_not_inherit_a_file_write_action() {
         .search("example.CSVWriteOptions.replace", None, None, 25)
         .unwrap();
     assert_eq!(exact[0].name, "example.CSVWriteOptions.replace");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2569,6 +2605,7 @@ fn intent_module_cross_references_do_not_outrank_a_topic_operation() {
     let index = DocsIndex::open(&dir).unwrap();
     let hits = index.search("em simulation", None, None, 25).unwrap();
     assert_eq!(hits[0].name, "example.create_pro_view", "{hits:?}");
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }
 
@@ -2604,5 +2641,6 @@ fn intent_topic_class_survives_a_dense_member_recall_window() {
         .search("Technology file", None, Some("other"), 25)
         .unwrap()
         .is_empty());
+    drop(index);
     std::fs::remove_dir_all(dir).unwrap();
 }

@@ -31,3 +31,9 @@ jobs:
       - run: cargo fetch --locked
         working-directory: mcp
       - run: python tools/verify_public_projection.py
+        id: projection
+      - name: Show public projection Python log
+        if: failure() && steps.projection.outcome == 'failure'
+        run: |
+          log=work/validation/public-projection-logs/python.log
+          if [ -f "$log" ]; then cat "$log"; fi

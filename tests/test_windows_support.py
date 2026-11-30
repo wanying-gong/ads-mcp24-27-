@@ -41,8 +41,11 @@ class InstallationDiscovery(unittest.TestCase):
             two = self.install(base / 'Keysight/ADS2024', '650.shp')
             # Duplicate candidates must not collapse two different installations of a build.
             three = self.install(base / 'another-install', '650.shp')
-            entries = discover_ads.discover(homes=base, roots=[one, one, three], windows=True,
-                                           environment={'ProgramFiles': str(base)})
+            with patch.object(discover_ads, 'registry_roots', return_value=[]):
+                entries = discover_ads.discover(
+                    homes=base, roots=[one, one, three], windows=True,
+                    environment={'ProgramFiles': str(base)},
+                )
             self.assertEqual([(entry['build'], Path(entry['root']).name) for entry in entries],
                              [('602.update2.2', 'ADS2099'), ('650.shp', 'ADS2024'), ('650.shp', 'another-install')])
             (two / 'config/de_ver.cfg').write_text('VERSION=../../bad\n')
